@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- WELCOME -->
+<div id="overlay">
+  <div class="welcome-box glass">
+    <h2>Hai sayang ❤️<br>aku punya sesuatu buat kamu...</h2>
+    <button id="startButton">Klik di sini ya 💕</button>
+  </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="bgMusic" loop>
+  <source src="assets/lagu.mp3" type="audio/mpeg">
+</audio>
+<button id="muteBtn">🔊</button>
+
+<!-- MAIN -->
+<div id="mainContent" class="hidden">
+
+  <h1 class="title">Happy Birthday, Sayangggkuuuu Cintakuuuu Cantikuuuuuu Kesayanggggkuuuu ❤️</h1>
+  <p id="typingText" class="subtext"></p>
+
+  <!-- GALERI -->
+  <section class="gallery">
+    <div class="gallery-item"><img src="assets/foto1.jpeg"></div>
+    <div class="gallery-item"><img src="assets/foto4.jpeg"></div>
+    <div class="gallery-item"><img src="assets/foto2.jpeg"></div>
+    <div class="gallery-item"><img src="assets/foto5.jpeg"></div>
+    <div class="gallery-item"><img src="assets/foto3.jpeg"></div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="video-section glass fade-in">
+  <video autoplay muted loop playsinline>
+    <source src="assets/video.mp4" type="video/mp4">
+  </video>
+</section>
+
+  <!-- SURAT -->
+  <section class="letter glass">
+    <p id="loveLetter">
+      Selamat ulang tahun, cintaku ❤️  
+      Hari ini bukan cuma tentang bertambahnya usiamu, tapi tentang betapa bersyukurnya aku karena kamu hadir di hidupku.  
+      
+      Kamu adalah alasan aku tersenyum setiap hari, alasan aku merasa dunia ini lebih hangat dan penuh warna.  
+      Terima kasih sudah menjadi kamu — yang selalu sabar, selalu perhatian, dan selalu ada buat aku.  
+      
+      Aku mungkin tidak sempurna, tapi satu hal yang pasti… aku akan selalu mencintaimu dengan cara terbaik yang aku bisa.  
+      
+      Semoga di umurmu yang sekarang, semua impianmu satu per satu jadi kenyataan.  
+      Semoga kamu selalu dikelilingi kebahagiaan, kesehatan, dan cinta yang tak pernah habis.  
+      
+      Dan semoga… aku tetap jadi bagian dari semua cerita indahmu ke depannya ❤️  
+      
+      I love you, today, tomorrow, and forever 💕
+    </p>
+  </section>
+
+  <!-- SURPRISE -->
+  <button id="surpriseBtn" class="btn-glow">Klik untuk kejutan! 🎁</button>
+  <p id="surpriseText"></p>
+
+  <footer>Dibuat dengan sepenuh hati sama M Wildan Fauzi Hidayat ❤️</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

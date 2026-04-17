@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* BACKGROUND ESTETIK (PAKAI FOTO + OVERLAY) */
+body {
+  background: url('assets/bg-love.jpg') center/cover no-repeat fixed;
+  overflow-x: hidden;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+
+/* OVERLAY PINK BLUR */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    rgba(255, 192, 203, 0.5),
+    rgba(255, 182, 193, 0.6),
+    rgba(255, 105, 180, 0.4)
+  );
+  backdrop-filter: blur(6px);
+  z-index: -1;
+}
+
+/* FLOATING HEART BACKGROUND */
+body::before {
+  content: "❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️";
+  position: fixed;
+  width: 100%;
+  animation: fall 12s linear infinite;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+/* WELCOME */
+#overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.welcome-box {
+  background: rgba(255,255,255,0.15);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(255, 182, 193, 0.5);
+}
+
+/* BUTTON */
+button {
+  padding: 12px 25px;
+  border: none;
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+  color: #000;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* MAIN */
+.hidden {
+  display: none;
+}
+
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3em;
+  margin-top: 30px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff; }
+  to { text-shadow: 0 0 25px #ff69b4; }
+}
+
+/* GALERI (RAPI + SAMA SEMUA) */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.gallery-item {
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.15);
+}
+
+/* VIDEO ESTETIK */
+.video-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px 0;
+}
+
+.video-section video {
+  width: 70%;
+  max-width: 750px;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(255, 105, 180, 0.5);
+  transition: 0.4s;
+  backdrop-filter: blur(10px);
+}
+
+.video-section video:hover {
+  transform: scale(1.03);
+}
+
+/* LETTER */
+.letter {
+  padding: 25px;
+  font-size: 1.1em;
+  max-width: 800px;
+  margin: auto;
+  background: rgba(255,255,255,0.12);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(255,255,255,0.2);
+  line-height: 1.8;
+}
+
+/* SURPRISE */
+#surpriseText {
+  margin-top: 15px;
+  font-size: 1.5em;
+  color: #ff4d6d;
+  text-shadow: 0 0 10px #fff;
+}
+
+/* FOOTER */
+footer {
+  margin: 30px 0;
+  font-size: 0.8em;
+  opacity: 0.8;
+}
+
+/* MUTE */
+#muteBtn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* ANIMASI */
+@keyframes fall {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(100vh); }
+}
+/* ===== RESPONSIVE HP ===== */
+@media (max-width: 768px) {
+
+  .title {
+    font-size: 2.2em;
+    padding: 0 10px;
+  }
+
+  #typingText {
+    font-size: 0.95em;
+    padding: 0 15px;
+  }
+
+  /* GALERI */
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .gallery-item {
+    border-radius: 12px;
+  }
+
+  /* VIDEO */
+  .video-section video {
+    width: 90%;
+    border-radius: 15px;
+  }
+
+  /* LETTER */
+  .letter {
+    margin: 15px;
+    font-size: 0.95em;
+    padding: 20px;
+  }
+
+  /* BUTTON */
+  button {
+    padding: 10px 18px;
+    font-size: 0.9em;
+  }
+
+  /* MUTE BTN */
+  #muteBtn {
+    top: 10px;
+    right: 10px;
+    padding: 8px;
+  }
+
+  /* FOOTER */
+  footer {
+    font-size: 0.7em;
+    padding: 0 10px;
+  }
+}
